@@ -1,0 +1,14 @@
+{
+  "name": "שלומית סוסן · עיצוב גבות",
+  "short_name": "שלומית סוסן",
+  "description": "סטודיו בוטיק לעיצוב גבות באשקלון. אומנות הגבות בדיוק ובאסתטיקה.",
+  "lang": "he",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5ede1",
+  "theme_color": "#1a0e08",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
