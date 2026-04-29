@@ -200,7 +200,7 @@
   }
 
   // ----------------------------------------------------------
-  // Image fallback (Unsplash hot-link safety net)
+  // Image fallback — graceful degradation if a media file 404s
   // ----------------------------------------------------------
   document.querySelectorAll('img').forEach(img => {
     img.addEventListener('error', () => {
